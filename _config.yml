@@ -1,0 +1,6 @@
+title: "How to Master Go: The Complete 2027 Golang Roadmap"
+description: "How to master Go (Golang) in 2027: a free step-by-step roadmap from basics to concurrency, generics, web services and profiling, with the best free and paid books, courses, tools, libraries, projects and FAQs."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
